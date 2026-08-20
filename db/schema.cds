@@ -21,7 +21,7 @@ entity Products : cuid, managed {
                                @Core.Immutable
                                @assert.unique
                                @assert.format: '^PROD-[0-9]{4}$'
-                               @assert.format.message: 'Code must look like PROD-1234';
+                               @assert.format.message: 'Code must look like PROD-followed by 4 numbers';
 
   listPrice     : Decimal(10,2) @mandatory @assert.range: [(0), _];
   price         : Decimal(10,2) @mandatory @assert.range: [(0), _];

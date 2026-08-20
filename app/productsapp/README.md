@@ -23,6 +23,8 @@ An SAP Fiori application.
 
 ### Starting the generated app
 
+
+
 -   This app has been generated using the SAP Fiori tools - App Generator, as part of the SAP Fiori tools suite.  To launch the generated app, start your CAP project:  and navigate to the following location in your browser:
 
 http://localhost:4004/inventory.productsapp/index.html
@@ -31,4 +33,5 @@ http://localhost:4004/inventory.productsapp/index.html
 
 1. Active NodeJS LTS (Long Term Support) version and associated supported NPM version.  (See https://nodejs.org)
 
+https://github.com/ravikirandhanavath-oss/inventory-app.git
 
